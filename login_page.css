@@ -1,0 +1,75 @@
+body{
+    background: linear-gradient(to right,rgb(140, 16, 124),rgb(255, 12, 154));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    background-color: white;
+    font-family: sans-serif;
+    padding: 30px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+}
+button{
+    margin-bottom: 13px;
+}
+h2{
+    text-align: center;
+}
+.form{
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+    }
+.login{
+    background: linear-gradient(to right,rgb(140, 16, 124),rgb(255, 12, 154));
+    height: 30px;
+    width: 120px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.signup{
+    background-color: none;
+    height: 30px;
+    width: 120px;
+    border: 0;
+    border-radius: 5px;
+   cursor: pointer;
+}
+.email{
+    padding: 2px;
+    border: none;
+    margin-bottom: 7px;
+    border-bottom: solid 1px;
+    cursor: pointer;
+}
+.password{
+    padding: 2px;
+    border: none;
+    border-bottom: solid 1px;
+    cursor: pointer;
+}
+.submit{
+    background: linear-gradient(to right,rgb(140, 16, 124),rgb(255, 12, 154));
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.forgot{
+    color: palevioletred;
+    font-size: small;
+}
+.member{
+    font-size: small
+}
+.now{
+    color: palevioletred;
+    font-size: small;
+}

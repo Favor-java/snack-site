@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* main .item{
+
+}
+main h2, main p, main button{
+    width: 100%;
+    text-align: center;
+    margin: 20px 0px 20px 0px;
+} */
+
+header{
+    background-color: black;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    padding: 20px 20px;
+}
+.container{
+    background-color: aquamarine;
+    padding: 45px;
+    text-align: center;
+}
+.box{
+    background-color: rgb(36, 51, 51);
+    padding: 20px;
+}
+.box h2{
+    font-size: 50px;
+    margin-bottom: 45px;
+}
+.box p{
+    font-size: 20px;
+    margin-bottom: 45px;
+}
+.box button {
+    padding: 20px 15px;
+}

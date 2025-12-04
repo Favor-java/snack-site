@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-image: url(10.37.30.jpeg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        #foreground{
+            background-color: rgba(0, 0, 0, 0.75);
+            width: 100vw;
+            height: 10px;
+            position: absolute;
+            z-index: 500;
+        }
+        header{
+            background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgb(5, 0, 28) rgba(113, 126, 182, 0.771));
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+        }
+        .logo{
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+        }
+        #contentbox{
+            background-color: rgba(255, 255, 255, 0.7);
+            width: 86%;
+            height: 500px;
+            margin-left: 7%;
+            z-index: 1000;
+            position: relative;
+        }
+    </style>
+<body>
+    <header>
+        <img src="10.37.27.jpeg" class="logo">
+        <h2>Suwalicious Sharwarma Spot</h2>
+        <span class="title"></span>
+    </header>
+    <div id = "foreground"></div>
+    <div id = "contentbox">
+        <div class="cards"></div>
+        <div class="cards"></div>
+        <div class="cards"></div>
+    </div>
+</body>
+</html>

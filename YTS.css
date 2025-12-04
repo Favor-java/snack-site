@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+body{
+    background-image:  url(YTS/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.container{
+    background-color: #333333c7;
+}
+.left{
+    flex : 1;
+    margin-left: 450px;
+    margin-right: 40px;  
+    display: flex;
+    align-items: center;
+}
+
+header{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 60px;
+    align-items: center;
+}
+.head{
+    color: rgb(139, 139, 139);
+    display: inline-block;
+    margin: 25px 25px;
+    list-style: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+.k{
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}
+.heads{
+    display: inline-block;
+    /* justify-content: space-between; */
+    color: white;
+}
+input{
+    background-color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: solid 1px rgb(87, 82, 82);
+}
+.box{
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+h1{
+    color: white;
+    font-size: 58px;
+    font-family: arial;
+    margin-bottom: 30px;
+    font-weight: bolder;
+}
+.info{
+    color: white;
+    font-size: 20px;
+    font-family: arial;
+    margin-bottom: 4px;
+}
+.important{
+    color: #428bca;
+    margin-bottom: 15px;
+    font-family: arial;
+    font-weight: bold;
+    font-size: 20px;
+}
+.update{
+    color: #428bca;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+h2{
+    color: white;
+     font-family: arial;
+}
+.middle{
+    margin-left: 750px;
+    margin-right: 400px;
+    margin-top: 30px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.featured{
+    color: #428bca;
+    margin-bottom: 15px;
+    font-family: arial;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 350px 350px 350px 350px;
+    column-gap: 16px;
+    row-gap: 40px;
+    border-top: solid 1px gray;
+    margin-left: 190px;
+    margin-right: 390px;
+    margin-top: -60px;
+    /* display: flex;
+    justify-content: center;
+    gap: 20px;
+    border: none; */
+    
+}
+.movie{
+    text-align: center;
+    padding: 20px 20px;
+}
+.img{
+    width: 100%;
+    border: white solid 8px;
+    border-radius: 8px;
+}

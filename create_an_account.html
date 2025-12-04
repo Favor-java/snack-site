@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an account</title>
+    <link rel="stylesheet" href="create_an_account.css">
+</head>
+<body>
+    <main>
+        <form name="personal-details">
+            <fieldset>
+                <legend>
+                    Add your personal details
+                </legend>
+                <div class="FullName">
+                    <label>Enter your FullName</label><br>
+                    <input type="text" name="FirstName" placeholder="Enter your FirstName"><br>
+                    <input type="text" name="LastName" placeholder="Enter your LastName"><br>
+                </div>
+                <label>Enter your nationality:</label><br>
+                <input type="text" name="nationality" placeholder="Your nationality"><br>
+                <label>Select Your D.O.B</label><br>
+                <input type="text" name="Age"><br>
+                <label>Enter your Address</label><br>
+                <input type="text" name="Address" placeholder="Enter your Address"><br>
+                <label>Your Gender:</label><br>
+                <span>male</span><input type="radio" name="Gender" value="male"><br>
+                <span>Female</span><input type="radio" name="Gender" value="Female"><br>
+                <textarea name="bio">
+                    Please Briefly Describe Yourself
+                </textarea> <br>
+                <input type="file" name="file">
+            </fieldset>
+            <fieldset>
+                <legend>
+                    Add your School details
+                </legend>
+                <label>School name:</label><br>
+                <input type="text" name="institution" placeholder="Enter your School name"><br>
+                <label>Your Faculty</label><br>
+                <select name="Faculty"><br>
+                    <option value="Engineering">Engineering</option>
+                    <option value="medical science">medical science</option>
+                    <option value="art">art</option>
+                    <option value="sport">sport</option>
+                    <option value="education">education</option>
+                    <option value="law">law</option>
+                    <option value="urban and religional planning">urban and religional planning</option>
+                    <option value="business adminstration">business adminstration</option>
+                </select><br>
+                <label>Year of Admission</label><br>
+                <input type="date" name="Year_of_admission"><br>
+                <label>programming</label><br>
+                <input type="text" name="programming" placeholder="Enter program"><br>
+            </fieldset>
+            <fieldset>
+                <legend>Enter your sign up details</legend>
+                <label>Enter you username</label><br>
+                <input type="text" name="username" placeholder="Enter your username"><br>
+                <label>Enter your email</label><br>
+                <input type="text" name="email" placeholder="Enter your email"><br>
+                <label>Enter your password</label><br>
+                <input type="text" name="password" placeholder="Enter your password"><br>
+                <label>Please confirm password</label><br>
+                
+                <input type="submit" name="submit" value="submit">
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>

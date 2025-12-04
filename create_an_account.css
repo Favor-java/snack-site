@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+main{
+    width: 90px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+form{
+    width: 100%;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    flex-direction: column;                                                                                                                                                                               
+}
+fieldset{
+    width: 80%;
+} 
+#personal{
+    width: 80%;
+}
